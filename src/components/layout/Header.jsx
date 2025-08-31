@@ -7,7 +7,7 @@ function Header({ onMenuClick }) {
   const { user } = useAuth();
   return (
     <header className="bg-white shadow-sm md:hidden"> {/* Header ini hanya tampil di mobile */}
-      <div className="flex items-center justify-between p-4">
+      <div className="flex items-center justify-between p-6">
         <div>
           <p className="text-xl font-bold text-gray-800">Trasolve</p>
         </div>
